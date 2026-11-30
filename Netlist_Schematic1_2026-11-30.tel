@@ -1,0 +1,45 @@
+$PACKAGES
+优信电子_5V3A升压 ! 优信电子_5V3A升压 ! '{Value}' ; 升压板 
+优信电子_保护板 ! 优信电子_保护板 ! '{Value}' ; 保护板 
+优信电子-TP4056-不带保护 ! 优信电子-TP4056-不带保护 ! '{Value}' ; TP4056 
+,
+        BATTERY-SMD_18650-1S-L77.1-W20.7-1 ! BATTERY-SMD_18650-1S-L77.1-W20.7-1 ! '{Value}' ,
+        ; BT1 
+C0805 ! C0805 ! 100nF ; C1 C3 
+C0805 ! C0805 ! 22uF ; C2 
+CONN-TH_LAIL-PZ2.54-4P-L ! CONN-TH_LAIL-PZ2.54-4P-L ! '{Value}' ; OLED1 OLED2 
+CONN-TH_MR30-M ! CONN-TH_MR30-M ! '{Value}' ; U3 
+CONN-TH_XT30UPB-F ! CONN-TH_XT30UPB-F ! '{Value}' ; CN1 
+HDR-TH_2P-P2.54-V-M ! HDR-TH_2P-P2.54-V-M ! '{Value}' ; 烧写 
+,
+        LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL ! LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL ! '{Value}' ,
+        ; U1 
+RES-TH_BD2.3-L6.3-P10.30-D0.6 ! RES-TH_BD2.3-L6.3-P10.30-D0.6 ! '330Ω' ; R1 
+SENSOR-TH_DHT11 ! SENSOR-TH_DHT11 ! '{Value}' ; U2 
+SW-SMD_4P-L6.2-W6.0-P4.50-LS9.0 ! SW-SMD_4P-L6.2-W6.0-P4.50-LS9.0 ! '{Value}' ,
+        ; MODE NEXT START 
+$A_PROPERTIES
+$NETS
+'+5V' ; 升压板.4 C1.2 C2.2 OLED1.1 OLED2.1 U1.15 U1.16 U2.1 U3.1 
+'$1N3' ; 烧写.2 U1.19 
+'$1N36' ; 保护板.4 CN1.1 TP4056.4 
+'$1N4' ; 烧写.1 U1.20 
+'$1N41' ; 保护板.2 升压板.2 TP4056.3 
+'$1N42' ; 升压板.1 CN1.2 
+'$1N5' ; C3.1 U1.13 
+'$1N52' ; 保护板.1 BT1.1 
+'$1N54' ; 保护板.3 BT1.2 
+'$1N55' ; R1.1 U1.43 
+'$1N56' ; R1.2 U3.2 
+GND ; 升压板.3 C1.1 C2.1 C3.2 MODE.3 NEXT.3 OLED1.2 OLED2.2 START.3 U1.17 U2.4 ,
+        U3.3 
+P02 ; MODE.1 U1.45 
+P03 ; NEXT.1 U1.46 
+P05 ; U1.2 U2.2 
+P10 ; START.1 U1.5 
+P14 ; OLED2.4 U1.8 
+P15 ; OLED2.3 U1.9 
+P24 ; OLED1.4 U1.37 
+P25 ; OLED1.3 U1.38 
+$SCHEDULE
+$END
